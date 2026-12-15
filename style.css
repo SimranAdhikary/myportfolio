@@ -1,0 +1,32 @@
+* {
+  background-color: #0b1020;
+  color: aliceblue;
+  font-style: Arial;
+  margin: 10px;
+}
+
+.nav-bar {
+  font-size: xx-large;
+  padding: 10px;
+  margin: 10px;
+  border-bottom: 2px solid rgb(123, 108, 80);
+  position: fixed;
+  width: 100%;
+}
+
+.about#about {
+  color: #9fa9ff;
+}
+
+.about-first {
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.about-details {
+  font-size: 1rem;
+}
+
+.image {
+  margin: 100px;
+}
