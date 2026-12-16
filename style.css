@@ -1,21 +1,32 @@
 * {
-  background-color: #0b1020;
-  color: aliceblue;
+  background-color: #faf0e6;
+  color: #a57e60;
   font-style: Arial;
-  margin: 10px;
+
+  margin: 0px 10px 10px 10px;
 }
 
 .nav-bar {
   font-size: xx-large;
+  font-weight: bolder;
   padding: 10px;
-  margin: 10px;
   border-bottom: 2px solid rgb(123, 108, 80);
   position: fixed;
-  width: 100%;
+  top: 0;
+  width: 95%;
+  display: flex;
+  justify-content: space-between;
 }
 
+.nav-bar a {
+  justify-content: end;
+  font-size: large;
+  margin-left: 10px;
+}
 .about#about {
-  color: #9fa9ff;
+  color: #82522d;
+  font-weight: 900;
+  margin-top: 50px;
 }
 
 .about-first {
@@ -28,5 +39,14 @@
 }
 
 .image {
+  margin-top: 50px;
   margin: 100px;
+  float: left;
+}
+
+span {
+  padding: 5px;
+  background-color: antiquewhite;
+  color: rgb(168, 101, 101);
+  border-radius: 10px;
 }
