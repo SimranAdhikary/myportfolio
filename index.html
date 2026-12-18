@@ -3,108 +3,168 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simu's Portfolio</title>
-
+    <title>Simran | Portfolio</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
+
   <body>
-    <div class="nav-bar">
-<div>Simran</div>
-<div class="right-nav">
-<a>Home</a>
-<a>About</a>
-<a>Projects</a>
-<a>Contact</a></div></div>
+    <!-- Navigation -->
+    <header class="nav-bar">
+      <div class="logo">Simran<span>.</span></div>
 
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
 
-    <img src="./uploads/Simu's Picture.jpg" height="350" alt="Simran Picture" class="image" />
+    <!-- About Section -->
+    <section class="about-section" id="home">
+      <div class="image-container">
+        <img src="./uploads/Simu's Picture.jpg" alt="Simran Adhikari" />
+      </div>
 
+      <div class="about" id="about">
+        <p class="section-label">ABOUT ME</p>
 
+        <h1>Building skills with curiosity and attention to detail.</h1>
 
-    <div class="about" id="about">ABOUT ME
-      <div class="about-first">Building skills with curiosity and attention to detail.</div>  
-      <div class="about-details">
-          <p>I am Simran Adhikari, a dedicated and analytical BSc.IT (Hons) student with a background in software development and strong attention to detail. I have foundational knowledge of frontend and backend technologies and a growing interest in Quality Assurance.</p>
+        <p>
+          I am Simran Adhikari, a dedicated and analytical BSc.IT (Hons) student
+          with a background in software development and strong attention to
+          detail. I have foundational knowledge of frontend and backend
+          technologies and a growing interest in Quality Assurance.
+        </p>
 
-          <p>My previous experience in accounting, customer service, and front-desk operations has helped me develop professionalism, communication, multitasking, system-handling skills, and careful attention to detail.</p>
-          
-          <p>I am particularly interested in software testing, usability, defect identification, and helping deliver reliable and user-friendly online products.</p></div>  
+        <p>
+          My previous experience in accounting, customer service, and front-desk
+          operations has helped me develop professionalism, communication,
+          multitasking, system-handling skills, and careful attention to detail.
+        </p>
 
-    <hr />
+        <p>
+          I am particularly interested in software testing, usability, defect
+          identification, and helping deliver reliable and user-friendly online
+          products.
+        </p>
 
-    <h2>Education</h2>
-    <ul>
-      <li>
-        Bachelor of Science in Information Technology (BSc.IT Hons)
-        <ul>
-          <li>Techspire College (Asia Pacific University)</li>
-        </ul>
-      </li>
-      <li>
-        Higher Secondary Level (+2)
-        <ul>
-          <li>Rehdon College</li>
-        </ul>
-      </li>
+        <a href="#experience" class="about-button"> Explore My Journey → </a>
+      </div>
+    </section>
 
-      <li>
-        Secondary Education Examination (SEE)
-        <ul>
-          <li>Nimble English Boarding School</li>
-        </ul>
-      </li>
-    </ul>
-    <hr />
+    <!-- Education -->
+    <section class="content-section" id="education">
+      <p class="section-label">MY BACKGROUND</p>
+      <h2>Education</h2>
 
-    <h2>Work Experience</h2>
-    <ul>
-      <h3><li>IME Remittance</li></h3>
-      <p>Accountant & Front Desk (Sender/Receiver)</p>
-      <ul>
-        <li>
-          Provided customer support and helped ensure smooth service delivery.
-        </li>
-        <li>
-          Developed strong attention to detail, system-handling skills, and
-          professionalism.
-        </li>
-        <li>
-          Verified customer identification and followed transaction procedures.
-        </li>
-      </ul>
+      <div class="card-container">
+        <div class="card">
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p class="institution">Techspire College (Asia Pacific University)</p>
+          <p>Currently pursuing BSc.IT (Hons).</p>
+        </div>
 
-      <h3><li>Star Marble and Sanitary Pvt. Ltd.</li></h3>
-      <p>Sales Assistant & Accountant</p>
-      <ul>
-        <li>
-          Coordinated sales and accounting tasks for smooth daily operations.
-        </li>
-        <li>Supported stock tracking and documentation.</li>
-        <li>
-          Strengthened communication, multitasking, and customer service skills.
-        </li>
-      </ul>
-    </ul>
-    <hr />
+        <div class="card">
+          <h3>Higher Secondary Level (+2)</h3>
+          <p class="institution">Rehdon College</p>
+        </div>
 
-    <div><h2>Skills</h2>
-<span>HTML</span>
-<span>CSS</span>
-<span>JavaScript</span>
-<span>React.js</span></div>
+        <div class="card">
+          <h3>Secondary Education Examination (SEE)</h3>
+          <p class="institution">Nimble English Boarding School</p>
+        </div>
+      </div>
+    </section>
 
-    <hr />
-    <h2>Awarded</h2>
-    <ul>
-      <li>
-        Red Hat System Administration <a href="./uploads/Red_Hat.jpg">View</a>
-      </li>
-      <li>
-        AWS Academy Graduate - Cloud Architecting - Training Badge
-        <a href="./uploads/AWS_Academy.jpg">View</a>
-      </li>
-    </ul>
+    <!-- Work Experience -->
+    <section class="content-section" id="experience">
+      <p class="section-label">PROFESSIONAL JOURNEY</p>
+      <h2>Work Experience</h2>
 
-    <div class="first-class" draggable="true" id="first-id">Hello there</div>
+      <div class="card-container">
+        <div class="card">
+          <h3>IME Remittance</h3>
+          <p class="institution">Accountant & Front Desk (Sender/Receiver)</p>
+
+          <ul>
+            <li>
+              Provided customer support and helped ensure smooth service
+              delivery.
+            </li>
+            <li>
+              Developed strong attention to detail, system-handling skills, and
+              professionalism.
+            </li>
+            <li>
+              Verified customer identification and followed transaction
+              procedures.
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Star Marble and Sanitary Pvt. Ltd.</h3>
+          <p class="institution">Sales Assistant & Accountant</p>
+
+          <ul>
+            <li>
+              Coordinated sales and accounting tasks for smooth daily
+              operations.
+            </li>
+            <li>Supported stock tracking and documentation.</li>
+            <li>
+              Strengthened communication, multitasking, and customer service
+              skills.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="content-section" id="skills">
+      <p class="section-label">WHAT I WORK WITH</p>
+      <h2>Technical Skills</h2>
+
+      <div class="skills-container">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React.js</span>
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section class="content-section">
+      <p class="section-label">ACHIEVEMENTS</p>
+      <h2>Certifications & Awards</h2>
+
+      <div class="card-container">
+        <div class="card award-card">
+          <h3>Red Hat System Administration</h3>
+          <a href="./uploads/Red_Hat.jpg" target="_blank">
+            View Certificate →
+          </a>
+        </div>
+
+        <div class="card award-card">
+          <h3>AWS Academy Graduate - Cloud Architecting</h3>
+          <a href="./uploads/AWS_Academy.jpg" target="_blank">
+            View Certificate →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <h2>Let's Connect!</h2>
+      <p>Thank you for visiting my portfolio.</p>
+      <p class="copyright">© 2026 Simran Adhikari. All rights reserved.</p>
+    </footer>
   </body>
 </html>
